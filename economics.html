@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  html, body {
+    background-color: #0a0e14;
+    margin: 0;
+    padding: 4px;
+    font-family: 'Ubuntu', sans-serif;
+    color: #c8d6e8;
+    max-width: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,212,170,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,212,170,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  a {
+    color: #4d9fff;
+  }
+
+  a:hover {
+    color: #00d4aa;
+  }
+
+  .page-content {
+    width: min(888px, 100%);
+    margin: 0 auto;
+  }
+
+  .page-header {
+    margin: 28px auto 34px;
+    line-height: 1.7;
+  }
+
+  h1, h2 {
+    color: #f5b942;
+  }
+
+  h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  h2 {
+    margin: 34px 0 10px;
+    font-size: 1.35rem;
+  }
+
+  .chart-intro {
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .chart-frame {
+    margin: 22px auto 34px;
+    width: 100%;
+  }
+
+  .econ-chart {
+    display: block;
+    width: 100%;
+    height: 525px;
+    border: 0;
+    overflow: hidden;
+  }
+
+  .chart-caption {
+    margin-top: 8px;
+    line-height: 1.6;
+  }
+
+  .sources {
+    margin: 30px 0 48px;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 600px) {
+    .econ-chart {
+      height: 420px;
+    }
+  }
+</style>
+</head>
+<body>
+<main class="page-content">
+  <header class="page-header">
+    <h1>Economics</h1>
+    <p>Economic indicators and long-run data for the United States. The charts below are embedded from <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer">FRED</a>.</p>
+  </header>
+
+  <section aria-labelledby="yield-curve-heading">
+    <h2 id="yield-curve-heading">Yield curve &amp; recession signals</h2>
+    <p class="chart-intro">Yield-curve inversions have preceded many U.S. recessions. These charts provide historical context; they are indicators, not a guarantee or a precise forecast of future economic conditions.</p>
+
+    <div class="chart-frame">
+      <iframe class="econ-chart" title="FRED yield curve chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MD3v&amp;width=880&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+    </div>
+    <div class="chart-frame">
+      <iframe class="econ-chart" title="FRED yield curve chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=Nzoo&amp;width=880&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+    </div>
+  </section>
+
+  <section aria-labelledby="indicators-heading">
+    <h2 id="indicators-heading">Additional U.S. economic indicators</h2>
+    <p class="chart-intro">Explore the charts for a broader view of U.S. economic and financial conditions, including indicators related to growth, prices, labor markets, interest rates, and the dollar.</p>
+
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MATv&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CSeL&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1tZfK&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ClIo&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1zyfb&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CZ3w&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <p class="chart-intro">Longer-term DXY data is also available on <a href="https://www.tradingview.com/symbols/TVC-DXY/" target="_blank" rel="noopener noreferrer">TradingView</a>.</p>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgb&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgX&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
+  </section>
+
+  <section aria-labelledby="debt-heading">
+    <h2 id="debt-heading">U.S. government debt</h2>
+    <div class="chart-frame">
+      <iframe class="econ-chart" title="U.S. government interest expense chart from FRED" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=20v67&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+      <p class="chart-caption">This chart shows how much the U.S. government pays in interest on its debt.</p>
+    </div>
+    <div class="chart-frame">
+      <iframe class="econ-chart" title="U.S. national debt chart from FRED" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZlF9&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+      <p class="chart-caption">The headline U.S. national debt figure includes debt held by the public and intragovernmental holdings. This series is updated quarterly and may be reported with a lag.</p>
+    </div>
+  </section>
+
+  <footer class="sources">
+    <p>Economic data is subject to revisions and publication delays. Consult the data providers for definitions, methodology, and the latest releases.</p>
+    <p><a href="./">Back to the Economic Indicators home page</a></p>
+  </footer>
+</main>
+</body>
+</html>
