@@ -1,6 +1,93 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Additional USA Economic Indicators</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  html, body {
+    background-color: #0a0e14;
+    margin: 0;
+    padding: 4px;
+    font-family: 'Ubuntu', sans-serif;
+    color: #c8d6e8;
+    max-width: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,212,170,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,212,170,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  a {
+    color: #4d9fff;
+  }
+
+  a:hover {
+    color: #00d4aa;
+  }
+
+  .usa-intro,
+  .usa-text,
+  .chart-caption {
+    width: min(888px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .usa-intro,
+  .usa-text {
+    line-height: 1.7;
+  }
+
+  .usa-chart,
+  .chart-caption {
+    max-width: 888px;
+  }
+
+  .usa-chart {
+    width: min(888px, 100%);
+    height: 525px;
+  }
+
+  .chart-frame {
+    width: min(888px, 100%);
+    margin: 0 auto;
+  }
+
+  .chart-caption {
+    margin-top: -5px;
+    text-align: left;
+  }
+
+  .usa-image {
+    max-width: 888px;
+    width: 100%;
+  }
+
+  @media (max-width: 600px) {
+    .usa-chart {
+      height: 420px;
+    }
+  }
+</style>
 </head>
 <body>
 
@@ -8,7 +95,7 @@
 <br>
 <br>
 
-<div align="center">
+<div align="center" class="usa-intro">
 These first two charts are an early warning signal of an upcoming recession.  Inversions in the yield curve have preceded every recession since the 1950's.
 <br>
 
@@ -19,22 +106,22 @@ Crucially it appears that a recession starts within a year of the curve rising a
 <br>
 <br>
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MD3v&width=880&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MD3v&width=880&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=Nzoo&width=880&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=Nzoo&width=880&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 <br>
 <br>
 <br>
 <br>
 
-<div style="width:888px; margin:0 auto; text-align:left;">
+<div class="usa-text">
 
-It is frequently suggested that global economies take their lead from the United States.  Wall St and US economic data seem to set the tone for every other market.  In 2022 US GDP was worth <a href="https://www.worldometers.info/gdp/gdp-by-country/" target="_blank">25.32%</a> of the world economy.  In 2023 that number rose to <a href="https://tradingeconomics.com/united-states/gdp" target="_blank">25.95%</a>.  And as of 2025 1 out of every 4 consumer dollars spent in the world is <a href="https://x.com/i/grok/share/NEIZOLBGKiLQLUuU5s2X5lFNG" target="_blank">spent in the US</a>.  If the US is so important then it may be useful to look at some key statistics.
+It is frequently suggested that global economies take their lead from the United States.  Wall St and US economic data seem to set the tone for every other market.  In 2022 US GDP was worth <a href="https://www.worldometers.info/gdp/gdp-by-country/" target="_blank">25.32%</a> of the world economy.  In 2023 that number rose to <a href="https://tradingeconomics.com/united-states/gdp" target="_blank">25.95%</a>.  And as of 2025 1 out of every 4 consumer dollars spent in the world is <a href="https://x.com/i/grok/share/NEIZOLBGKiLQLuU5s2X5lFNFG" target="_blank">spent in the US</a>.  If the US is so important then it may be useful to look at some key statistics.
 <br>
 <br>
 In my opinion the 5 main indicators of US economic health are 1. <a href="http://en.wikipedia.org/wiki/Federal_funds_rate" target="_blank">Interest Rates</a>, 2. Unemployment, 3. Inflation, 4. GDP, and 5. Exchange Rate
@@ -50,7 +137,7 @@ The charts on this page are all "official data" and it has been suggested that t
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MATv&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MATv&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 
 </div>
 
@@ -58,35 +145,35 @@ The charts on this page are all "official data" and it has been suggested that t
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CSeL&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CSeL&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1tZfK&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1tZfK&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ClIo&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ClIo&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1zyfb&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1zyfb&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CZ3w&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CZ3w&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <div align="center">
@@ -98,14 +185,14 @@ Longer term DXY data can be found <a href="https://www.tradingview.com/symbols/T
 
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgb&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgb&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
 <br>
 <br>
 
 <div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgX&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px;" allowTransparency="true" loading="lazy"></iframe>
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgX&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowTransparency="true" loading="lazy"></iframe>
 </div>
 
   
@@ -113,15 +200,15 @@ Longer term DXY data can be found <a href="https://www.tradingview.com/symbols/T
 <br>
 
 <div align="center">
-<img src="https://media.ycharts.com/quote_page_images/c220051a4bbee549fc9b0074c2d406e9.png" width="888">
+<img class="usa-image" src="https://media.ycharts.com/quote_page_images/c220051a4bbee549fc9b0074c2d406e9.png" alt="US economic indicator chart">
 </div>
 
 <br>
 <br>
 
-<div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=20v67&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px; display:block;" allowTransparency="true" loading="lazy"></iframe>
-<div style="width:888px; margin-top:-5px;">
+<div class="chart-frame">
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=20v67&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; display:block;" allowTransparency="true" loading="lazy"></iframe>
+<div class="chart-caption">
 This is how much money the US Government pays in interest on debts.
 </div>
 </div>
@@ -129,9 +216,9 @@ This is how much money the US Government pays in interest on debts.
 <br>
 <br>
 
-<div align="center">
-<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZlF9&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:888px; height:525px; display:block;" allowTransparency="true" loading="lazy"></iframe>
-<div style="width:888px; margin-top:-5px;">
+<div class="chart-frame">
+<iframe class="usa-chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZlF9&width=888&height=475" scrolling="no" frameborder="0" style="overflow:hidden; display:block;" allowTransparency="true" loading="lazy"></iframe>
+<div class="chart-caption">
 The headline U.S. national debt figure (includes both debt held by the public and intragovernmental holdings like Social Security trust funds).  The above chart is updated quarterly with a lag.  To see the current US debt look at the <a href="https://www.pgpf.org/national-debt-clock/" target="_blank">US National Debt Clock</a>.  For even more detail look at <a href="https://www.usdebtclock.org/" target="_blank">this debt clock</a>.
 </div>
 </div>
