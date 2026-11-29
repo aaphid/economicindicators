@@ -15,8 +15,6 @@
     font-family: 'Ubuntu', sans-serif;
     color: #c8d6e8;
     max-width: 100%;
-    position: relative;
-    z-index: 1;
   }
 
   body::before {
@@ -28,12 +26,10 @@
       linear-gradient(90deg, rgba(0,212,170,0.03) 1px, transparent 1px);
     background-size: 40px 40px;
     pointer-events: none;
-    z-index: 0;
   }
 
   body > * {
     position: relative;
-    z-index: 1;
   }
 
   a {
@@ -44,115 +40,46 @@
     color: #00d4aa;
   }
 
-  .page-content {
+  .economics {
     width: min(888px, 100%);
     margin: 0 auto;
   }
 
-  .page-header {
-    margin: 28px auto 34px;
-    line-height: 1.7;
-  }
-
-  h1, h2 {
-    color: #f5b942;
-  }
-
   h1 {
-    margin-bottom: 8px;
-    font-size: clamp(2rem, 6vw, 3rem);
+    color: #f5b942;
+    margin: 28px 0 24px;
   }
 
   h2 {
-    margin: 34px 0 10px;
-    font-size: 1.35rem;
+    color: #f5b942;
+    margin: 30px 0 12px;
   }
 
-  .chart-intro {
+  p {
     line-height: 1.7;
-    margin-bottom: 20px;
-  }
-
-  .chart-frame {
-    margin: 22px auto 34px;
-    width: 100%;
-  }
-
-  .econ-chart {
-    display: block;
-    width: 100%;
-    height: 525px;
-    border: 0;
-    overflow: hidden;
-  }
-
-  .chart-caption {
-    margin-top: 8px;
-    line-height: 1.6;
-  }
-
-  .sources {
-    margin: 30px 0 48px;
-    line-height: 1.7;
-  }
-
-  @media (max-width: 600px) {
-    .econ-chart {
-      height: 420px;
-    }
   }
 </style>
 </head>
 <body>
-<main class="page-content">
-  <header class="page-header">
-    <h1>Economics</h1>
-    <p>Economic indicators and long-run data for the United States. The charts below are embedded from <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer">FRED</a>.</p>
-  </header>
+<main class="economics">
+  <h1>Economics</h1>
 
-  <section aria-labelledby="yield-curve-heading">
-    <h2 id="yield-curve-heading">Yield curve &amp; recession signals</h2>
-    <p class="chart-intro">Yield-curve inversions have preceded many U.S. recessions. These charts provide historical context; they are indicators, not a guarantee or a precise forecast of future economic conditions.</p>
+  <h2>What is money?</h2>
+  <h2>Fiat</h2>
 
-    <div class="chart-frame">
-      <iframe class="econ-chart" title="FRED yield curve chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MD3v&amp;width=880&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-    </div>
-    <div class="chart-frame">
-      <iframe class="econ-chart" title="FRED yield curve chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=Nzoo&amp;width=880&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-    </div>
-  </section>
+  <p>Most of us think of dollars, euros, or whatever currency our government issues. Almost all modern currencies are fiat money—they have no intrinsic value and are not backed by gold or any other physical commodity. Instead, their value rests on collective trust, political stability, and legal tender laws, which require creditors to accept the currency for taxes and the settlement of debts.</p>
 
-  <section aria-labelledby="indicators-heading">
-    <h2 id="indicators-heading">Additional U.S. economic indicators</h2>
-    <p class="chart-intro">Explore the charts for a broader view of U.S. economic and financial conditions, including indicators related to growth, prices, labor markets, interest rates, and the dollar.</p>
+  <p>Central banks control the supply of base money and can expand it largely as they choose. They do this mainly by creating electronic reserves when they buy assets or lend to banks, rather than by running physical printing presses. As then-RBA Governor Philip Lowe put it during the COVID-19 period when asked where the money for bond purchases came from:<br>“This is the beauty of central banking. Central banks are unique entities and they can create money… We are the one entity in the country that can create money just out of nothing.” (He later clarified that the process is electronic: the RBA simply credits commercial banks’ accounts at the Reserve Bank.)</p>
 
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=MATv&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CSeL&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1tZfK&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ClIo&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1zyfb&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1CZ3w&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <p class="chart-intro">Longer-term DXY data is also available on <a href="https://www.tradingview.com/symbols/TVC-DXY/" target="_blank" rel="noopener noreferrer">TradingView</a>.</p>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgb&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-    <div class="chart-frame"><iframe class="econ-chart" title="FRED economic data chart" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZTgX&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div>
-  </section>
+  <p>During the COVID-19 years, many central banks—including the RBA—expanded their balance sheets sharply while governments ran large deficits. Broad money measures rose rapidly, and inflation later accelerated. While rapid money supply growth is a major driver of inflation, it is not an automatic, isolated trigger; inflation also depends on how quickly money circulates (velocity) and the economy's capacity to produce goods. During the pandemic monetary expansion combined with direct fiscal stimulus, pent-up demand, and severe supply-chain disruptions combined to drive prices sharply higher.</p>
 
-  <section aria-labelledby="debt-heading">
-    <h2 id="debt-heading">U.S. government debt</h2>
-    <div class="chart-frame">
-      <iframe class="econ-chart" title="U.S. government interest expense chart from FRED" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=20v67&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-      <p class="chart-caption">This chart shows how much the U.S. government pays in interest on its debt.</p>
-    </div>
-    <div class="chart-frame">
-      <iframe class="econ-chart" title="U.S. national debt chart from FRED" src="https://fred.stlouisfed.org/graph/graph-landing.php?g=1ZlF9&amp;width=888&amp;height=475" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-      <p class="chart-caption">The headline U.S. national debt figure includes debt held by the public and intragovernmental holdings. This series is updated quarterly and may be reported with a lag.</p>
-    </div>
-  </section>
+  <p>While central banks create base reserves, commercial banks create the vast majority of the money people actually use in the form of digital bank deposits. When a bank makes a loan, it does not simply hand over cash from someone else's savings. Instead, it creates a brand-new deposit in the borrower’s account through double-entry bookkeeping: a loan asset on the bank's books is matched by a new deposit liability. That new deposit is spendable money. When the loan is spent, the deposit moves through the banking system; when the loan is repaid, the deposit is extinguished and the money disappears.</p>
 
-  <footer class="sources">
-    <p>Economic data is subject to revisions and publication delays. Consult the data providers for definitions, methodology, and the latest releases.</p>
-    <p><a href="./">Back to the Economic Indicators home page</a></p>
-  </footer>
+  <p>The old textbook "fractional-reserve multiplier" story—where a bank receives a $1,000 deposit, keeps 10% in reserve, lends out $900, and repeats the cycle across banks—is no longer an accurate description of modern banking. Many major economies, including the United States (since March 2020), Australia, the UK, and Canada, no longer enforce mandatory reserve ratios. Today, commercial bank lending is primarily constrained by capital adequacy rules, liquidity requirements, funding costs, central bank interest rates, and the availability of creditworthy borrowers. Each individual bank earns interest only on the specific loans held on its own balance sheet, yet the banking system as a whole expands the broad money supply well beyond the quantity of central bank reserves.</p>
+
+  <p>Because both central banks and commercial banks create fiat money, the overall money supply can grow faster than the economy’s ability to produce goods and services. Furthermore, because bank deposits are payable on demand while bank loans are tied up in longer-term assets, bank runs remain an ongoing vulnerability.</p>
+
+  <p>Ultimately, both central banks and commercial banks create the money we rely on every day and if money is persistently over-created or public trust breaks down, the purchasing power of existing money can erode, sometimes severely.  Many people believe that banks have created too much money and that this is largely what has driven inflation, ie. the value of our fiat currencies continuously declines.  Inflation can be considered a tax on our wealth.</p>
 </main>
 </body>
 </html>
