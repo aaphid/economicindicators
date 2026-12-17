@@ -28,6 +28,11 @@
       font-weight: bold !important;
       font-size: 14px !important;
     }
+    #embed .highcharts-axis-title,
+    #embed .highcharts-axis-title tspan,
+    #embed .highcharts-yaxis .highcharts-axis-title {
+      font-size: 14px !important;
+    }
 
     /* Live Market Data: bigger and shifted well into column 2.
        Tweak these numbers to taste. */
@@ -96,7 +101,7 @@
                 <noscript>To get the WTI <a href="http://www.oil-price.net/dashboard.php?lang=en#TABLE2">oil price</a>, please enable Javascript.</noscript>
                 <br><br>
                 <script type="text/javascript" src="https://www.bullionvault.com/chart/bullionvaultchart.js"></script>
-                <div id="embed" style="height: 190px; width: 280px;"></div>
+                <div id="embed" style="height: 220px; width: 280px; overflow: visible;"></div>
                 <script type="text/javascript">
                   var options = {
                     bullion: 'gold',
