@@ -49,6 +49,12 @@
       margin: 0;
       text-align: center;
     }
+    .kitco-wrap {
+      width: var(--lm-width);
+      position: relative;
+      left: var(--lm-shift);
+      text-align: left;
+    }
     .live-market-label {
       position: relative;
       left: var(--lm-label-offset);
@@ -150,9 +156,11 @@
               </div>
               <br><br>
               <br><br><br><br>
-              <div class="widget-block" style="text-align: left;"><div style="text-align:left;">
+              <div class="kitco-wrap widget-block">
+                <div style="text-align:left;">
                 <a href="https://aaphid.github.io/economicindicators/gold.html" target="_blank" rel="noopener noreferrer"><img alt="Gold quotes from kitco.com" src="https://www.kitconet.com/charts/metals/gold/t24_au_en_auoz_2.gif" style="border:none; border-radius:3px; width:100%; max-width:240px; height:auto;"></a>
-              </div></div>
+                </div>
+              </div>
             </td>
           </tr>
         </table>
