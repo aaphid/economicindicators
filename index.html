@@ -23,6 +23,11 @@
     .btn-gold:hover { background: rgba(255, 191, 71, 0.18); }
     .btn-weather { background: rgba(255,107,53,0.10); border-color: rgba(255,107,53,0.35); color: #ff6b35; }
     .btn-weather:hover { background: rgba(255,107,53,0.18); }
+    #embed .highcharts-yaxis-labels text,
+    #embed .highcharts-yaxis-labels tspan {
+      font-weight: bold !important;
+      font-size: 14px !important;
+    }
 
     /* Live Market Data: bigger and shifted well into column 2.
        Tweak these numbers to taste. */
@@ -90,9 +95,27 @@
                 <script type="text/javascript" src="https://www.oil-price.net/TABLE2/gen.php?lang=en"> </script>
                 <noscript>To get the WTI <a href="http://www.oil-price.net/dashboard.php?lang=en#TABLE2">oil price</a>, please enable Javascript.</noscript>
                 <br><br>
-                <div class="widget-block"><div style="text-align:center;">
-                  <a href="https://aaphid.github.io/economicindicators/gold.html" target="_blank" rel="noopener noreferrer"><img alt="Gold quotes from kitco.com" src="https://www.kitconet.com/charts/metals/gold/t24_au_en_auoz_2.gif" style="border:none; border-radius:3px; width:100%; max-width:240px; height:auto;"></a>
-                </div></div>
+                <script type="text/javascript" src="https://www.bullionvault.com/chart/bullionvaultchart.js"></script>
+                <div id="embed" style="height: 190px; width: 280px;"></div>
+                <script type="text/javascript">
+                  var options = {
+                    bullion: 'gold',
+                    currency: 'AUD',
+                    timeframe: '1d',
+                    chartType: 'line',
+                    miniChartModeAxis: 'oz',
+                    referrerID: 'MYUSERNAME',
+                    containerDefinedSize: true,
+                    miniChartMode: true,
+                    displayLatestPriceLine: true,
+                    switchBullion: true,
+                    switchCurrency: true,
+                    switchTimeframe: true,
+                    switchChartType: false,
+                    exportButton: true
+                  };
+                  var chartBV = new BullionVaultChart(options, 'embed');
+                </script>
                 <br><br>
                 <div class="button-wrap"><button type="button" class="nav-button btn-gold" onclick="window.open('https://aaphid.github.io/economicindicators/gold.html', '_blank', 'noopener,noreferrer')">Gold</button></div>
                 <div class="button-wrap"><button type="button" class="nav-button btn-usa" onclick="window.open('https://aaphid.github.io/economicindicators/additional-usa-indicators.html', '_blank', 'noopener,noreferrer')">+ USA Economic Data</button></div>
@@ -120,6 +143,10 @@
                   <noscript><div class="statcounter"><a title="web statistics" href="https://statcounter.com/free-web-stats/" target="_blank" rel="noopener noreferrer"><img class="statcounter" src="https://c.statcounter.com/9955760/0/2c748479/0/" alt="web statistics"></a></div></noscript>
                 </div>
               </div>
+              <br><br>
+              <div class="widget-block"><div style="text-align:center;">
+                <a href="https://aaphid.github.io/economicindicators/gold.html" target="_blank" rel="noopener noreferrer"><img alt="Gold quotes from kitco.com" src="https://www.kitconet.com/charts/metals/gold/t24_au_en_auoz_2.gif" style="border:none; border-radius:3px; width:100%; max-width:240px; height:auto;"></a>
+              </div></div>
             </td>
           </tr>
         </table>
