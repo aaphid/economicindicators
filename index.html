@@ -24,6 +24,7 @@
     .btn-weather { background: rgba(255,107,53,0.10); border-color: rgba(255,107,53,0.35); color: #ff6b35; }
     .btn-weather:hover { background: rgba(255,107,53,0.18); }
     /* Bold and enlarge the price axis labels on the right */
+    /* Bold and enlarge the price axis labels on the right */
     #embed .highcharts-yaxis-labels text,
     #embed .highcharts-yaxis-labels tspan {
       font-weight: bold !important;
@@ -37,15 +38,26 @@
       font-size: 14px !important;
     }
 
-    /* White text for "Gold 1 day GMT+11" */
+    /* White background for the top header (HTML header bar) */
+    #embed > div:first-child,
+    #embed [class*="header"],
+    #embed [class*="Header"],
+    #embed [class*="toolbar"],
+    #embed [class*="title"] {
+      background: #ffffff !important;
+      background-color: #ffffff !important;
+      color: #000000 !important;
+    }
+
+    /* Dark text for "Gold 1 day GMT+11" if it is part of the chart itself */
     #embed .highcharts-title,
     #embed .highcharts-title tspan,
     #embed .highcharts-subtitle,
     #embed .highcharts-subtitle tspan,
     #embed .highcharts-caption,
     #embed .highcharts-caption tspan {
-      fill: #ffffff !important;
-      color: #ffffff !important;
+      fill: #000000 !important;
+      color: #000000 !important;
     }
 
     /* Live Market Data: bigger and shifted well into column 2.
@@ -114,7 +126,7 @@
                 <script type="text/javascript" src="https://www.oil-price.net/TABLE2/gen.php?lang=en"> </script>
                 <noscript>To get the WTI <a href="http://www.oil-price.net/dashboard.php?lang=en#TABLE2">oil price</a>, please enable Javascript.</noscript>
                 <br><br><br>
-                <strong>24 Hour Gold</strong>
+                <strong>24 Hour Gold</strong><br>
                 <script type="text/javascript" src="https://www.bullionvault.com/chart/bullionvaultchart.js"></script>
                 <div id="embed" style="height: 190px; width: 280px; "></div>
                 <script type="text/javascript">
