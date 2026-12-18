@@ -49,6 +49,21 @@
       color: #ffffff !important;
     }
 
+    #embed .highcharts-title,
+    #embed .highcharts-title tspan,
+    #embed .highcharts-subtitle,
+    #embed .highcharts-subtitle tspan,
+    #embed .highcharts-caption,
+    #embed .highcharts-caption tspan,
+    #embed svg.highcharts-root text.highcharts-title,
+    #embed svg.highcharts-root text.highcharts-title tspan,
+    #embed svg.highcharts-root text.highcharts-subtitle,
+    #embed svg.highcharts-root text.highcharts-subtitle tspan,
+    #embed svg.highcharts-root text.highcharts-caption,
+    #embed svg.highcharts-root text.highcharts-caption tspan {
+      display: none !important;
+    }
+
     /* Live Market Data: bigger and shifted well into column 2.
        Tweak these numbers to taste. */
     .left-block-table { width: 100%; table-layout: auto; }
@@ -117,7 +132,7 @@
                 <br><br>
                 <strong>24 Hour Gold</strong><br>
                 <script type="text/javascript" src="https://www.bullionvault.com/chart/bullionvaultchart.js"></script>
-                <div style="display: inline-block; border-top: 35px solid #fff; line-height: 0;">
+                <div style="display: inline-block; border-top: 8px solid #fff; line-height: 0;">
                   <div id="embed" style="height: 190px; width: 280px; "></div>
                 </div>
                 <script type="text/javascript">
