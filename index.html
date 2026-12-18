@@ -49,18 +49,9 @@
       color: #ffffff !important;
     }
 
-    #embed .highcharts-title,
-    #embed .highcharts-title tspan,
-    #embed .highcharts-subtitle,
-    #embed .highcharts-subtitle tspan,
-    #embed .highcharts-caption,
-    #embed .highcharts-caption tspan,
-    #embed svg.highcharts-root text.highcharts-title,
-    #embed svg.highcharts-root text.highcharts-title tspan,
-    #embed svg.highcharts-root text.highcharts-subtitle,
-    #embed svg.highcharts-root text.highcharts-subtitle tspan,
-    #embed svg.highcharts-root text.highcharts-caption,
-    #embed svg.highcharts-root text.highcharts-caption tspan {
+    #bullion-chart-frame [class*="highcharts-title"],
+    #bullion-chart-frame [class*="highcharts-subtitle"],
+    #bullion-chart-frame [class*="highcharts-caption"] {
       display: none !important;
     }
 
@@ -132,7 +123,8 @@
                 <br><br>
                 <strong>24 Hour Gold</strong><br>
                 <script type="text/javascript" src="https://www.bullionvault.com/chart/bullionvaultchart.js"></script>
-                <div style="display: inline-block; border-top: 8px solid #fff; line-height: 0;">
+                <div id="bullion-chart-frame" style="display: inline-block; line-height: 0;">
+                  <div aria-hidden="true" style="width: 280px; height: 8px; background: #fff;"></div>
                   <div id="embed" style="height: 190px; width: 280px; "></div>
                 </div>
                 <script type="text/javascript">
